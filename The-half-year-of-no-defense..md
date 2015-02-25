@@ -63,3 +63,6 @@ Sibrek Inodnitig emerged from the craftdwarf's workshop all worn out. He had not
 
 #### 25th of Timber
 The leaves on the trees surrounding the fortress are changing colours, it is a really beautiful sight to behold. Unfortunately the Statue garden is nowhere near done.
+
+#### 2nd of Moonstone
+The winter has come. I now only have 3 months left here. The time seems to be flying by so quickly and my goals are still unfulfilled. Personal bashing aside, we had another run in with a goblin thief. Those bloody burglars just can keep their greedy fingers to themselves. I shall try to erect some walls and drawbridges before my mandate is up.
