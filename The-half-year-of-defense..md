@@ -24,3 +24,16 @@ Boardtempest -> The Large Midnight
 Also Tulon Nameswords have been elected mayor of the Bould of Reputations, replacing Kosoth Ringlashed.
 
 This has truly been a busy day, hopefully we can get to trading as soon as the caravan has set up their goods.
+
+Supplementary: As the day draws to a close I am exhausted by the trade negotiations. They desire the following goods from us next year:
+* Short swords        168 (High priority)
+* Legwear             187 (Highest priority)
+* anvils              166 (High priority)
+* ammunition          186 (High priority)
+* Leather waterskins  177 (High priority)
+* Thread              160 (medium priority)
+* large gems          187 (high)
+* backpacks           202 (highest)
+* cloth               164 (high)
+* goblets             210 (highest)
+* blocks              125 (low)
