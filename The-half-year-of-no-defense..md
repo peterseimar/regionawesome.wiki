@@ -60,3 +60,6 @@ Sibrek Inodnitig began working on something in the craftdwarf's workshop. He ref
 
 #### 18th of Timber
 Sibrek Inodnitig emerged from the craftdwarf's workshop all worn out. He had not talked to anyone in three days. He held aloft his creation, it was a phyllite mini-forge. He then rushed of to get a drink and then went back to his regular duties.
+
+#### 25th of Timber
+The leaves on the trees surrounding the fortress are changing colours, it is a really beautiful sight to behold. Unfortunately the Statue garden is nowhere near done.
