@@ -24,3 +24,6 @@ Still no luck with finding metal which is, of course, a shit situation. We found
 
 ###14:th of Malachite 178
 Immigrants! Jay! Except, they suck at pretty much everything. I'll order them to help some of our multi-role-dwarves, and maybe things will start going a little smoother around here. They also brought a stray rooster chick. Since we already have one for 5 hens, we will probably eat him in  a later stage. He will make wonderful bone arrows.
+
+###9:th of Galena 178
+My mandate is nearing its end, and we have still not found any sign of metal, but we are digging deeper, as any dwarf should. At least the trade depot is set up, so maybe we will be able to buy metal for our most important needs. I'll tell the new stonecrafter to start making cheap crafts to sell to the next caravan.
