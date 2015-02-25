@@ -69,3 +69,7 @@ The winter has come. I now only have 3 months left here. The time seems to be fl
 
 #### 18th of Moonstone
 Today I assigned Asob Melbillektad as bookkeeper. He was then given an office and told to make sure that all counts were accurate. He eagerly went to work.
+
+#### 10th of opal
+It is getting cold outside now, the water in the pond just froze solid.
+We have managed to raise some walls around the entrance to the fort, now we just need to be able to seal of the access to the trade depot at will and we will be a little bit more safe. As there have been no sign of metal in the rock I fear that there might not be any metal here to be found, at least not any shallow metals. Maybe I should have focused on finding metal instead of walls for defenses... I hope my successor have better luck finding metal than I had. Maybe if I keep digging deeper I might find some... yes that is it, deeper into the depth of the mountain, surely there must be some metal....
