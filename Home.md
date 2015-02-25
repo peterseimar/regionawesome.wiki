@@ -27,3 +27,6 @@ Immigrants! Jay! Except, they suck at pretty much everything. I'll order them to
 
 ###9:th of Galena 178
 My mandate is nearing its end, and we have still not found any sign of metal, but we are digging deeper, as any dwarf should. At least the trade depot is set up, so maybe we will be able to buy metal for our most important needs. I'll tell the new stonecrafter to start making cheap crafts to sell to the next caravan.
+
+###28:th of Galena 178
+My mandate is up, for this time. In this half year we have dug pretty deep, but still not found any metal. Howerver, we have found a lot of gems, which we could probably trade for metal until we find some of our own. It will be up to my successor I guess.
