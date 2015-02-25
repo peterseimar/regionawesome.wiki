@@ -17,4 +17,4 @@ The colony is getting set up faily nice, with a farm-level, a basic industry-lev
 
 ###19:th of Felsite 178
 Today the miners found a large underground cavern!
-For now we will stay away from it, since we don't want to get our asses handed to us by cave spiders. We will approach the cavern at a later stage.
+For now we will stay away from it, since we don't want to get our asses handed to us by cave spiders. We will approach the cavern at a later stage. We have sighted Pond grabbers in the underground lake, and we have no reason to start messing with them yet.
