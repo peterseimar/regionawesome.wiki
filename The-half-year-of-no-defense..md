@@ -72,4 +72,8 @@ Today I assigned Asob Melbillektad as bookkeeper. He was then given an office an
 
 #### 10th of opal
 It is getting cold outside now, the water in the pond just froze solid.
-We have managed to raise some walls around the entrance to the fort, now we just need to be able to seal of the access to the trade depot at will and we will be a little bit more safe. As there have been no sign of metal in the rock I fear that there might not be any metal here to be found, at least not any shallow metals. Maybe I should have focused on finding metal instead of walls for defenses... I hope my successor have better luck finding metal than I had. Maybe if I keep digging deeper I might find some... yes that is it, deeper into the depth of the mountain, surely there must be some metal....
+We have managed to raise some walls around the entrance to the fort, now we just need to be able to seal of the access to the trade depot at will and we will be a little bit more safe. As there have been no sign of metal in the rock I fear that there might not be any metal here to be found, at least not any shallow metals. Maybe I should have focused on finding metal instead of walls for defenses... I hope my successor have better luck finding metal than I had. Maybe if I keep digging deeper I might find some... yes that is it, deeper into the depth of the mountain, surely there must be some metal...
+
+#### 19th of Opal
+I realized that we had a lot of hens and two roosters, and figured that egg production was the logical next step. We have constructed two nest boxes just outside of the fort in the chicken pen. Hopefully we will have some tasty eggs soon.
+
