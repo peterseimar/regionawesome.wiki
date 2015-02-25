@@ -57,3 +57,6 @@ In the afternoon Sibrek Inodnitig the farmer pushed Tirist Lungsilver from the c
 
 #### 15th of Timber
 Sibrek Inodnitig began working on something in the craftdwarf's workshop. He refuses to tell me what he is working on, almost downright ignoring me. He kept muttering something about Uvash Zithis though.
+
+#### 18th of Timber
+Sibrek Inodnitig emerged from the craftdwarf's workshop all worn out. He had not talked to anyone in three days. He held aloft his creation, it was a phyllite mini-forge. He then rushed of to get a drink and then went back to his regular duties.
