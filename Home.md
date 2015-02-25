@@ -30,3 +30,8 @@ My mandate is nearing its end, and we have still not found any sign of metal, bu
 
 ###28:th of Galena 178
 My mandate is up, for this time. In this half year we have dug pretty deep, but still not found any metal. Howerver, we have found a lot of gems, which we could probably trade for metal until we find some of our own. It will be up to my successor I guess.
+
+### Mattias
+
+#### 1st of Limestone
+As I arrive at the entrance to what I shall be calling my home for the next half year, all that greeted me was bunch of animals grazing in the sun. It took me a while to actually locate the entrance to the fort as it was not clearly set out. The entrance consisted of a couple of stairs that I feared was the main stairs running through the fort, and that was it. There had been no effort put into the planning for defense against all the scary things that lurks in the lands. I made it my goal for my mandate to plan for and start setting up defenses around the perimeters.
