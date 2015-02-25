@@ -50,3 +50,7 @@ We spotted a bunch of dwarfs traveling towards us, however the did not look like
 
 Their sad faces were painful to look at, but they quickly came to terms with the facts and asked for other work instead. I said that furniture haulers were in short supply, and they seemed happy enough at that.
 
+#### 14th of Timber
+As I get closer to the middle of my mandate I realize that my goal might be unreachable. I have had to settle for minor things such as comfort and trying maximize production output with what I had been given. I feel good though as the miners have started digging out the space where our future legendary dining hall will be! I am just sad that I most likely will not see it finished. I have seen the drawings for it and it looks good.
+
+In the afternoon Sibrek Inodnitig the farmer pushed Tirist Lungsilver from the craftdwarf's workshop and claimed it for him self. He then proceeded to run around in the fortress looking for things. It was as if he was possessed.
