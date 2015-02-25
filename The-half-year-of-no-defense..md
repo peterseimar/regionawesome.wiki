@@ -44,3 +44,9 @@ Where did last month go? I have been so caught up with work that the month just 
 The sleeping quarters are in the process of being moved down 10 levels to ensure that the population is not disturbed by the stone and metal industry. This has inevitably upset some of the population, however, when they realize that the move is for the greater good they will come to terms with it.
 
 The caravan left us today, going to other settlements. I hope them the best of luck on their journey and may the fortune ever be in their favor.
+
+#### 25th of Sandstone
+We spotted a bunch of dwarfs traveling towards us, however the did not look like a caravan. It was some migrants that had arrived and asked to be allowed to settle down here at Yearlingbell. We welcomed them with open arms. A fresh workforce is always welcome at an expanding fortress. There were 10 in total new arrivals, 3 of which were fisherdwarfs who had heard of the rich fishing grounds. I was sad to inform them that, other than the small pond outside of the entrance, there were not much in the way of fishing to be found here until we have managed to establish an militia and taken control over the underground cavern which hosted a magnificent underwater lake.
+
+Their sad faces were painful to look at, but they quickly came to terms with the facts and asked for other work instead. I said that furniture haulers were in short supply, and they seemed happy enough at that.
+
