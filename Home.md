@@ -18,3 +18,6 @@ The colony is getting set up faily nice, with a farm-level, a basic industry-lev
 ###19:th of Felsite 178
 Today the miners found a large underground cavern!
 For now we will stay away from it, since we don't want to get our asses handed to us by cave spiders. We will approach the cavern at a later stage. We have sighted Pond grabbers in the underground lake, and we have no reason to start messing with them yet.
+
+###12:th of Malachite 178
+Still no luck with finding metal which is, of course, a shit situation. We found a way around the cavern, and is slowly digging deeper. Slowly because our miners are away sleeping, and also needs to dig out room for our metal industry, which is a little contradicting, since we have no metal ore.
