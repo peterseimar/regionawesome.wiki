@@ -54,3 +54,6 @@ Their sad faces were painful to look at, but they quickly came to terms with the
 As I get closer to the middle of my mandate I realize that my goal might be unreachable. I have had to settle for minor things such as comfort and trying maximize production output with what I had been given. I feel good though as the miners have started digging out the space where our future legendary dining hall will be! I am just sad that I most likely will not see it finished. I have seen the drawings for it and it looks good.
 
 In the afternoon Sibrek Inodnitig the farmer pushed Tirist Lungsilver from the craftdwarf's workshop and claimed it for him self. He then proceeded to run around in the fortress looking for things. It was as if he was possessed.
+
+#### 15th of Timber
+Sibrek Inodnitig began working on something in the craftdwarf's workshop. He refuses to tell me what he is working on, almost downright ignoring me. He kept muttering something about Uvash Zithis though.
