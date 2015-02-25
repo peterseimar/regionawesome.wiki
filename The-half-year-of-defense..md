@@ -25,7 +25,8 @@ Also Tulon Nameswords have been elected mayor of the Bould of Reputations, repla
 
 This has truly been a busy day, hopefully we can get to trading as soon as the caravan has set up their goods.
 
-Supplementary: As the day draws to a close I am exhausted by the trade negotiations. They desire the following goods from us next year:
+#### 20th of Limestone
+As the day draws to a close I am exhausted by the trade negotiations. They desire the following goods from us next year:
 * Short swords        168 (High priority)
 * Legwear             187 (Highest priority)
 * anvils              166 (High priority)
@@ -37,3 +38,9 @@ Supplementary: As the day draws to a close I am exhausted by the trade negotiati
 * cloth               164 (high)
 * goblets             210 (highest)
 * blocks              125 (low)
+
+#### 18th of Sandstone
+Where did last month go? I have been so caught up with work that the month just passed me by.
+The sleeping quarters are in the process of being moved down 10 levels to ensure that the population is not disturbed by the stone and metal industry. This has inevitably upset some of the population, however, when they realize that the move is for the greater good they will come to terms with it.
+
+The caravan left us today, going to other settlements. I hope them the best of luck on their journey and may the fortune ever be in their favor.
