@@ -23,4 +23,4 @@ For now we will stay away from it, since we don't want to get our asses handed t
 Still no luck with finding metal which is, of course, a shit situation. We found a way around the cavern, and is slowly digging deeper. Slowly because our miners are away sleeping, and also needs to dig out room for our metal industry, which is a little contradicting, since we have no metal ore.
 
 ###14:th of Malachite 178
-Immigrants! Jay! Except, they suck at pretty much everything. I'll order them to help some of our multi-role-dwarves, and maybe things will start going a little smoother around here.
+Immigrants! Jay! Except, they suck at pretty much everything. I'll order them to help some of our multi-role-dwarves, and maybe things will start going a little smoother around here. They also brought a stray rooster chick. Since we already have one for 5 hens, we will probably eat him in  a later stage. He will make wonderful bone arrows.
