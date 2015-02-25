@@ -66,3 +66,6 @@ The leaves on the trees surrounding the fortress are changing colours, it is a r
 
 #### 2nd of Moonstone
 The winter has come. I now only have 3 months left here. The time seems to be flying by so quickly and my goals are still unfulfilled. Personal bashing aside, we had another run in with a goblin thief. Those bloody burglars just can keep their greedy fingers to themselves. I shall try to erect some walls and drawbridges before my mandate is up.
+
+#### 18th of Moonstone
+Today I assigned Asob Melbillektad as bookkeeper. He was then given an office and told to make sure that all counts were accurate. He eagerly went to work.
