@@ -9,6 +9,18 @@ As I arrive at the entrance to what I shall be calling my home for the next half
 We had a run in with a thief yesterday. Apparently some goods were lying around outside and attracted some unwanted characters. I have ordered a stockpile for miscellaneous goods to be set up until we have managed to create specific rooms for more stockpiles. The work with bringing in the wares lying around is on the way. Also, on a side note it has stopped raining. I should set up a statue garden outside to prevent the population from becoming cave adapted.
 
 #### 15th of Limestone
-A caravan has been spotted at the edge of the claim. Hopefully they carry some metals for traps and gypsum for plaster. We could also use some fish. The population is getting bored of the same old food ration of raw plump helmets.
+A caravan has been spotted at the edge of the claim. Hopefully they carry some metals for traps and gypsum for plaster. We could also use some fish. The population is getting bored of the same old food ration of raw plump helmets. I assigned Tirist Vunomral to the position of broker, she has no previous experiences in the trade but I believe that her characteristics will make her perfect for the job.
 
 Supplementary: I just realized that there is no river near by. This means that we have to rely on caravans for fish and that we have to dig into the caverns bellow for a water supply for the hospital.
+
+#### 16th of Limestone
+The liaison from the mountain homes informed me of multiple kidnappings all over the land. I seems that the goblins are rather aggressive at this time, we will have to look after ourselves and, eventually, our young ones. The defenses now have higher priority than ever in my mind.
+The liaison also carried news of conquests of places I have never heard of by groups that I have never read about. I am ashamed to admit that my knowledge of our history has never been very good.
+I scribbled down the names for later study when time was available.
+the places and the groups that were conquered:
+Claspedsalves -> The Whiskered Seducer
+Boardtempest -> The Large Midnight
+
+Also Tulon Nameswords have been elected mayor of the Bould of Reputations, replacing Kosoth Ringlashed.
+
+This has truly been a busy day, hopefully we can get to trading as soon as the caravan has set up their goods.
