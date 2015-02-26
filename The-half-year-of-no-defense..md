@@ -88,3 +88,6 @@ One of the miners approached me today with a proposition for a rather large dig.
 We struck malachite today. Finally we can start to produce copper weaponry and copper trap components. I will order the excavation of the Malachite ore veins as soon as possible, this will provide my successor with ore to start the metal industry. To bad it was not iron. I guess you can't get everything...
 
 Supplementary: We struck sphalerite yesterday, however, it is useless on its own so I did not think it was worth mentioning but now that we have copper we can make brass if we wish.
+
+#### 26th of Obsidian
+Just as I were finishing of some final paperwork for my mandate here, I get the report that Etur Toralthob has been taken by a fey mood. He claimed a metalsmith's forge and started screaming for metal bars. I ordered for some gold ore and Malachite to be smelted post haste in the hope that I could satisfy Eturs desire for metal bars before my mandate is over, this however seems unlikely with only two days remaining... I hope we have everything else Etur needs to finish his project when my successor arrives.
