@@ -7,6 +7,7 @@ As I arrive at the entrance to what I shall be calling my home for the next half
 
 #### 3rd of Limestone
 We had a run in with a thief yesterday. Apparently some goods were lying around outside and attracted some unwanted characters. I have ordered a stockpile for miscellaneous goods to be set up until we have managed to create specific rooms for more stockpiles. The work with bringing in the wares lying around is on the way. Also, on a side note it has stopped raining. I should set up a statue garden outside to prevent the population from becoming cave adapted.
+I ordered the miners to stop digging deeper as their efforts were needed elsewhere. I hope this won't come back and bite me later down the road..
 
 #### 15th of Limestone
 A caravan has been spotted at the edge of the claim. Hopefully they carry some metals for traps and gypsum for plaster. We could also use some fish. The population is getting bored of the same old food ration of raw plump helmets. I assigned Tirist Vunomral to the position of broker, she has no previous experiences in the trade but I believe that her characteristics will make her perfect for the job.
@@ -74,6 +75,13 @@ Today I assigned Asob Melbillektad as bookkeeper. He was then given an office an
 It is getting cold outside now, the water in the pond just froze solid.
 We have managed to raise some walls around the entrance to the fort, now we just need to be able to seal of the access to the trade depot at will and we will be a little bit more safe. As there have been no sign of metal in the rock I fear that there might not be any metal here to be found, at least not any shallow metals. Maybe I should have focused on finding metal instead of walls for defenses... I hope my successor have better luck finding metal than I had. Maybe if I keep digging deeper I might find some... yes that is it, deeper into the depth of the mountain, surely there must be some metal...
 
+#### 14th of Opal
+WE HAVE STRUCK METAL! Joy of joy! it is gold, but it is metal! We will try and dig deeper and see if we can't find some more usable metal for weapons and traps! This is however a step in the right direction!
+
 #### 19th of Opal
 I realized that we had a lot of hens and two roosters, and figured that egg production was the logical next step. We have constructed two nest boxes just outside of the fort in the chicken pen. Hopefully we will have some tasty eggs soon.
 
+#### 11th of Obsidian
+One of the miners approached me today with a proposition for a rather large dig. It was three rooms in the same shape and size as the dining hall on the dining hall level, in the formation of a four leaf clover. As I now have less than a month left here I decided to let my successor decide what to make of it and asked the miner to give the drawings of the rooms to him or her.
+
+####
