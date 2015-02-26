@@ -86,3 +86,5 @@ One of the miners approached me today with a proposition for a rather large dig.
 
 #### 15th of Obsidian
 We struck malachite today. Finally we can start to produce copper weaponry and copper trap components. I will order the excavation of the Malachite ore veins as soon as possible, this will provide my successor with ore to start the metal industry. To bad it was not iron. I guess you can't get everything...
+
+Supplementary: We struck sphalerite yesterday, however, it is useless on its own so I did not think it was worth mentioning but now that we have copper we can make brass if we wish.
