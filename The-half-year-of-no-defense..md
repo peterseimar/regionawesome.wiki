@@ -84,4 +84,5 @@ I realized that we had a lot of hens and two roosters, and figured that egg prod
 #### 11th of Obsidian
 One of the miners approached me today with a proposition for a rather large dig. It was three rooms in the same shape and size as the dining hall on the dining hall level, in the formation of a four leaf clover. As I now have less than a month left here I decided to let my successor decide what to make of it and asked the miner to give the drawings of the rooms to him or her.
 
-####
+#### 15th of Obsidian
+We struck malachite today. Finally we can start to produce copper weaponry and copper trap components. I will order the excavation of the Malachite ore veins as soon as possible, this will provide my successor with ore to start the metal industry. To bad it was not iron. I guess you can't get everything...
