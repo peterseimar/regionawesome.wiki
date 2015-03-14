@@ -32,3 +32,6 @@ Before we start getting this mandate on, I should make a list of aims and goals 
 
 ### 2:nd of Granite 179
 Just day two, and the metal bar problem seems to be solved. Hopefully thats all Etur needed for now. A cobold thief has been found also, but he got away. Nothing big I guess.
+
+### 5:th of Granite 179
+The walls are coming up great. The people are really effective this time around. Maybe because there are more workers, or they simply have become better at moving stuff. Someone thought moving the metal bars to the trade depot was a good idea, but I prefer them next to the metalsmith, so I told them to move the stuff back to the workshops. Etur have started working on something, so the screaming have stopped, which is a nice change.
