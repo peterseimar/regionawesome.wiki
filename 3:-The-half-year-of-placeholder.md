@@ -40,4 +40,4 @@ The walls are coming up great. The people are really effective this time around.
 And on the sixth day... Etur is done, and have made a really shiny golden sword, Ungegzat. I have no intentions of using it in battle, since we are going for silver hammers all around, but i't will most likely be sold very expensively, or if we can shw it of somehow. More on that later. For now, Etur has calmed down and will continue make stuff. He seems to have gotten a LOT better at smithing during this litte crazy-incident.
 
 ### 14:th of Granite 179
-And looky here. Elves. Goddamned elves. Lucky for them, the drawbridge for the trading depot is not finished yet, so I guess they can come in. I will look at what they have, but I certainly don't trust them. I'll cut down a coule of more trees. Because I need more wood, and because it'll piss of the Elves. 
+And looky here. Elves. Goddamned elves. Lucky for them, the drawbridge for the trading depot is not finished yet, so I guess they can come in. I will look at what they have, but I certainly don't trust them. I'll cut down a couple of more trees. Because I need more wood, and because it'll piss of the Elves. 
