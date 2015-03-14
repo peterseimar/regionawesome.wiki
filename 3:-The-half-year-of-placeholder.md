@@ -41,3 +41,8 @@ And on the sixth day... Etur is done, and have made a really shiny golden sword,
 
 ### 14:th of Granite 179
 And looky here. Elves. Goddamned elves. Lucky for them, the drawbridge for the trading depot is not finished yet, so I guess they can come in. I will look at what they have, but I certainly don't trust them. I'll cut down a couple of more trees. Because I need more wood, and because it'll piss of the Elves. 
+
+### 22:th of Granite 179
+We have mined for more gold ore, and the training room is coming up slowly but steadily. I made it large enough for 9 soldiers at a time, because go big or go home. The elves have unloaded all their stuff, so I'll will go look for what they are trading.
+
+Well, I'm not very impressed with what they were offering, so i bought some fruit, berries and a dingo. I gave them some stone earrings in return, and they seemed happy. I think they lost this trade, but appearently they seems to like their earrings. I'll never understand elves.
