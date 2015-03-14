@@ -55,3 +55,6 @@ We might have a problem with one of the new immigrants. At first I was happy to 
 
 ### 10:th of Slate 179
 Now we have made a room for him, separated from the rest of the dwarves. He told me he was 124 years old, so there's no doubt in my mind that he is a vampire. I told him to build a fishing workshop in his own room. He seemed to think that that was completely normal, especially since we don't even have any fishing water. Well, the door is locked now, and we will make sure he will never leave that room. Ever. Vampire bastard.
+
+### 11:th of Slate 179
+As an experiment, the vampire is going to do the bookkeeping in his sealed room. Might work. In that case, he will be our eternal undying bookkeeper. Sucks to be him.
