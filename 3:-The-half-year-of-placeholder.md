@@ -13,3 +13,22 @@ Walking down the stairs, things look alot like I left it, at least with the basi
 At the metal industies i see Etur, some new guy running the metall industry. He was screaming something about metal bars. Hopefully some smelter is on that, or we may have to do something about Etur. He seems totally nuts, even by my standards.
 
 I continue to descend the stairs and find some kind of larger rooms. Maybe offices? I'm going to handle the rooms as offices, whether they like it or not. The work with the giant dining room seems to go well, we just need more furniture in there. 
+
+Now the inspection is complete, and things look rather good actually. I'm relieved that they found som metal finally, and that we even have found native gold! This will make fine shiny statues and crafts. We should totally import some steel and make a lot of great weapons and armor.
+
+Before we start getting this mandate on, I should make a list of aims and goals for the coming two seasonbs:
+
+### High priority
+* Wall in the trade depot and put in a drawbridge.
+* Get some metal bars for Etur. That crazy bastard.
+* Train some soldiers. Tekkud still sucks att hammering things. Especially since he does'nt even have a hammer.
+* Make hammers
+
+### Lower priority
+* Make expensive shit from gold, and sell it.
+* Wall in a larger area at the surface so we can safely(hah) grow surface plants.
+
+
+
+### 2:nd of Granite 179
+Just day two, and the metal bar problem seems to be solved. Hopefully thats all Etur needed for now. A cobold thief has been found also, but he got away. Nothing big I guess.
