@@ -52,3 +52,6 @@ Operation "huge wall" has been started, just as a tired pack of travelers arrive
 
 ### 1:st of Slate 179
 We might have a problem with one of the new immigrants. At first I was happy to see that a new guy, Catten Ilnomal, is rather good with a spear. However, something is very off with him. He seems to have killed a lot of people, more than he should have even for a soldier. Rumors tell that he even killed dwarves! I don't like it! He might be a vampire, and I will not have a vampire catastrophe on my mandate! But I have a plan. Oh, he will how we handle vampires where I come from...
+
+### 10:th of Slate 179
+Now we have made a room for him, separated from the rest of the dwarves. He told me he was 124 years old, so there's no doubt in my mind that he is a vampire. I told him to build a fishing workshop in his own room. He seemed to think that that was completely normal, especially since we don't even have any fishing water. Well, the door is locked now, and we will make sure he will never leave that room. Ever. Vampire bastard.
