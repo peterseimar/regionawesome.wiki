@@ -58,3 +58,6 @@ Now we have made a room for him, separated from the rest of the dwarves. He told
 
 ### 11:th of Slate 179
 As an experiment, the vampire is going to do the bookkeeping in his sealed room. Might work. In that case, he will be our eternal undying bookkeeper. Sucks to be him.
+
+### 18:th of Slate 179
+We have just founded our first squad: The Hammerrerers. They are hammerers. But they lack hammers and shields, which are in productions right now. Also, the large wall is up, and we are building drawbridges right now. We could start thinking about making the wall higher, and maybe planning archer towers too, to keep us safe.
