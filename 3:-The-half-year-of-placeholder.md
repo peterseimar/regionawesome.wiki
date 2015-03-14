@@ -1,4 +1,4 @@
-# The half year of <<placeholder>>
+# The half year of placeholder
 
 ### Seimar
 
