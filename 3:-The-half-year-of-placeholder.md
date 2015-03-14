@@ -35,3 +35,6 @@ Just day two, and the metal bar problem seems to be solved. Hopefully thats all 
 
 ### 5:th of Granite 179
 The walls are coming up great. The people are really effective this time around. Maybe because there are more workers, or they simply have become better at moving stuff. Someone thought moving the metal bars to the trade depot was a good idea, but I prefer them next to the metalsmith, so I told them to move the stuff back to the workshops. Etur have started working on something, so the screaming have stopped, which is a nice change. We have also started making wooden spears för the combat training. I've picked up a crazy but good idea for training our soldiers. It might work, or someone will get horribly pierced by a lot of spears.
+
+### 6:th of Granite 179
+And on the sixth day... Etur is done, and have made a really shiny golden sword, Ungegzat. I have no intentions of using it in battle, since we are going for silver hammers all around, but i't will most likely be sold very expensively, or if we can shw it of somehow. More on that later. For now, Etur has calmed down and will continue make stuff. He seems to have gotten a LOT better at smithing during this litte crazy-incident.
