@@ -46,3 +46,6 @@ And looky here. Elves. Goddamned elves. Lucky for them, the drawbridge for the t
 We have mined for more gold ore, and the training room is coming up slowly but steadily. I made it large enough for 9 soldiers at a time, because go big or go home. The elves have unloaded all their stuff, so I'll will go look for what they are trading.
 
 Well, I'm not very impressed with what they were offering, so i bought some fruit, berries and a dingo. I gave them some stone earrings in return, and they seemed happy. I think they lost this trade, but appearently they seems to like their earrings. I'll never understand elves.
+
+### 27:th of Granite 179
+Operation "huge wall" has been started, just as a tired pack of travelers arrive. They seem to be migrants from the Mountainhomes, and of course they are welcome here. We can allways need some more help, especially now when we are starting the military training soon.
