@@ -13,7 +13,7 @@ Our expedition team is skilled in craftmanship, furnace operation and mining. We
 We'll begin digging out our fortress as soon as possible, because rain makes dwarves soaked. And soaked dwarves are unhappy dwarves.
 
 ###3:rd of Felsite 178
-The colony is getting set up faily nice, with a farm-level, a basic industry-level and a level for sleeping quarters. The next step will be to get the bedrooms furnished and when the miners are done with digging out the industry area, we will begin searching deeper for valuable and useful metals!
+The colony is getting set up fairly nice, with a farm-level, a basic industry-level and a level for sleeping quarters. The next step will be to get the bedrooms furnished and when the miners are done with digging out the industry area, we will begin searching deeper for valuable and useful metals!
 
 ###19:th of Felsite 178
 Today the miners found a large underground cavern!
